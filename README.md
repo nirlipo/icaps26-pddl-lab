@@ -1,6 +1,9 @@
 # PDDL in Classical Planning, Hands-On Tutorial Lab
 
-**Instructor:** Nir Lipovetzky (nir.lipovetzky@unimelb.edu.au), The University of Melbourne
+**Instructor:** Nir Lipovetzky, The University of Melbourne
+
+**Contact:** firstname.surname@unimelb.edu.au | https://nirlipo.github.io
+
 **Event:** ICAPS 2026 Summer School, 22 June 2026
 
 ---
